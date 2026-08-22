@@ -2,7 +2,7 @@
 ### 👋 Hi, I'm Kaniz Fatema!
 
 # 💫 About Me:
- 🎓Computer Science student at Universiti Teknologi Malaysia (UTM) with a growing interest in **AI, Machine Learning, Data Analytics, Automation, and Full-Stack Development**.<br><br>💡 I enjoy building practical projects, experimenting with AI tools, and learning how technology can solve real-world problems.<br><br> 🚀 Currently exploring Python, AI Agents, LLMs, LangChain, APIs, and Data Analytics** while continuously improving my technical skills.<br><br>📌Always learning. Always building.<br>
+ 🎓Computer Science student at Universiti Teknologi Malaysia (UTM) with a growing interest in **AI, Machine Learning, Data Analytics, Automation, and Full-Stack Development**.<br><br>💡 I enjoy building practical projects, experimenting with AI tools, and learning how technology can solve real-world problems.<br><br> 🚀 Currently exploring Python, AI Agents, LLMs, LangChain, APIs, and Data Analytics while continuously improving my technical skills.<br><br>📌Always learning. Always building.<br>
 
 
 ## 🌐 Socials:
